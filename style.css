@@ -1,0 +1,176 @@
+/* ---------- Reset ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Page ---------- */
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: linear-gradient(#e9ffb8, #fffbd6);
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ---------- Header and buttons ---------- */
+header {
+  background: #ff5e3a;
+  text-align: center;
+  padding: 18px 10px;
+  border-bottom: 5px solid #ffd400;
+}
+
+header p {
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.nav a,
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 22px;
+  border-radius: 30px;
+  border: 3px solid #fff;
+  transition: transform 0.2s;
+}
+
+.nav a {
+  background: #ff2e93;
+  color: #fff;
+}
+
+.nav a.active {
+  background: #ffd400;
+  color: #c2185b;
+}
+
+.nav a:hover,
+.btn:hover {
+  transform: scale(1.1);
+}
+
+/* ---------- Main content ---------- */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: #e0116f;
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.intro {
+  margin-bottom: 15px;
+}
+
+hr {
+  border: none;
+  border-top: 4px solid #ffd400;
+  margin: 15px 0 25px;
+}
+
+/* ---------- Cards ---------- */
+.card {
+  border-radius: 14px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+}
+
+.card p {
+  margin-bottom: 12px;
+}
+
+.orange { background: #ff6a3d; }
+.green  { background: #2ecc40; }
+.purple { background: #b84dff; }
+.blue   { background: #00b4ff; }
+.pink   { background: #ff2e93; }
+
+.btn {
+  background: #fff;
+  color: #e0116f;
+  border-color: #ffd400;
+}
+
+/* ---------- Grid (used on Top Stars and Fan Zone) ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.grid .card {
+  margin: 0;
+}
+
+/* ---------- Picture circles ---------- */
+.emoji {
+  display: block;
+  width: 90px;
+  height: 90px;
+  line-height: 90px;
+  text-align: center;
+  font-size: 3rem;
+  background: #fff;
+  border: 4px solid #ffd400;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 10px 0 20px;
+}
+
+.hero .emoji {
+  margin: 0;
+}
+
+/*
+/* ---------- Real photos ---------- */
+.photo {
+  display: block;
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border: 4px solid #ffd400;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  background: #fff;
+}
+.hero .photo {
+  margin: 0;
+}
+.hero a {
+  transition: transform 0.2s;
+}
+
+.hero a:hover {
+  transform: scale(1.15);
+}
